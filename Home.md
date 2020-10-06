@@ -2,7 +2,7 @@ QuickBlox-PHP-REST-APIs is a modern PHP library based on QuickBlox. It provides 
 
 All the REST-APIs created in PHP so you can easily configure in any of the PHP frameworks easily.
 
-**## Implemented Modules:**
+# Implemented Modules:
 
 - Authentication
 - Users
