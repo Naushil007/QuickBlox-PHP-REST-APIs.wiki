@@ -2,7 +2,7 @@ Setup all your credentials in the `config.php` file.
 
 // Application credentials - Change to yours (found in QB Dashboard)
 
-DEFINE('APPLICATION_ID', 'Enter Your Application ID'); // Enter your application ID
+`DEFINE('APPLICATION_ID', 'Enter Your Application ID'); // Enter your application ID`
 
 DEFINE('AUTH_KEY', "Enter Your Auth Key"); // Enter yur auth key
 
