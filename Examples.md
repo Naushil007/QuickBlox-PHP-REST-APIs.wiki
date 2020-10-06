@@ -1,3 +1,4 @@
 - Token API
+
  ` $tokenAuth = createSession();`
-  `$token = $tokenAuth->session->token;`
+ `$token = $tokenAuth->session->token;`
