@@ -1,0 +1,3 @@
+- QucikBlox-PHP-REST-APIs is a modern PHP library based on QuickBlox. 
+- It provides mapping with API methods defined in the QuickBlox doc. 
+- It also supports a basic integration with the new QuickBlox APIs.
